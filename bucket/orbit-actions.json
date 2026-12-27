@@ -1,5 +1,5 @@
 {
-    "version": "0.1.11",
+    "version": "0.1.12",
     "description": "Fast radial (pie) menu launcher for Windows, written in Rust. A native rewrite of Kando.",
     "homepage": "https://github.com/Goldingeng/Orbit-Actions",
     "license": "MIT",
@@ -9,16 +9,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.11/Orbit-Actions-0.1.11-windows-x64.zip",
-            "hash": "5678d47987d2ccab07d0ba3b149d2abf6ca4ad1e4a22daf8f41bdc3ea92f28ba"
+            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.12/Orbit-Actions-0.1.12-windows-x64.zip",
+            "hash": "c3d8a6e597ec7b0c229c74442fee8f84bf6ba704841d164f02819bc6a8d94819"
         },
         "32bit": {
-            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.11/Orbit-Actions-0.1.11-windows-x86.zip",
-            "hash": "c719833de2168eaa1584b24b5f45050e685489e32b7b9a061df35f9d8cb6bd78"
+            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.12/Orbit-Actions-0.1.12-windows-x86.zip",
+            "hash": "efa86ed7c94d5401b09b4d773b123dc722a28dc99b486411dab0957aa57be5fb"
         },
         "arm64": {
-            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.11/Orbit-Actions-0.1.11-windows-arm64.zip",
-            "hash": "7352d295767aff1db67128e0d56f18f2329a66d1f0a4047c2ae551a1aeda438c"
+            "url": "https://github.com/Goldingeng/Orbit-Actions/releases/download/v0.1.12/Orbit-Actions-0.1.12-windows-arm64.zip",
+            "hash": "25b9483a910132844f6c03c48c9f1b71de6f09526bb159146361d07932d3b2a0"
         }
     },
     "pre_install": [
